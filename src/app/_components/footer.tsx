@@ -23,7 +23,7 @@ export function Footer() {
         <div className='border-b border-white/20 pb-8'>
           <h4 className='text-3xl font-semibold mb-8 text-center'>Marcas que trabalhamos</h4>
 
-          <div className="grid grid-cols-2 lg:grid-cols-6 gap-8">
+          <div className="grid grid-cols-2 lg:grid-cols-5 gap-8">
             {brands.map((item, index) => (
               <div key={index} className='bg-white p-4 rounded-lg flex items-center justify-center'>
                 <Image
