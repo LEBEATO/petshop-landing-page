@@ -6,6 +6,7 @@ import whiskas from '../../../public/whiskas.png'
 import natural from '../../../public/natural.png'
 import Image from 'next/image'
 import { FacebookLogo, InstagramLogo, YoutubeLogo, WhatsappLogo } from '@phosphor-icons/react/dist/ssr'
+import Link from 'next/link'
 
 const brands = [
   { name: "Royal Canin", logo: royal },
@@ -48,14 +49,14 @@ export function Footer() {
           <div>
             <h3 className='text-2xl font-semibold mb-2'>Pet Shop Dev</h3>
             <p className='mb-4'>Cuidando do seu melhor amigo com amor e dedicação.</p>
-            <a
+            <Link
               target='_blank'
               href={`https://wa.me/556799998800?text=Olá vim pelo site e gostaria de mais informações`}
               className='bg-green-500 px-4 py-2 rounded-md flex items-center justify-center w-fit gap-2'
             >
               <WhatsappLogo className='w-5 h-5' />
               Contato via WhatsApp
-            </a>
+            </Link>
           </div>
 
 
@@ -70,24 +71,24 @@ export function Footer() {
           <div>
             <h3 className='text-2xl font-semibold mb-2'>Redes sociais</h3>
             <div className='flex gap-4'>
-              <a
+              <Link
                 href="#"
                 target='_blank'
               >
                 <FacebookLogo className='w-8 h-8' />
-              </a>
-              <a
+              </Link>
+              <Link
                 href="#"
                 target='_blank'
               >
                 <InstagramLogo className='w-8 h-8' />
-              </a>
-              <a
+              </Link>
+              <Link
                 href="#"
                 target='_blank'
               >
                 <YoutubeLogo className='w-8 h-8' />
-              </a>
+              </Link>
             </div>
           </div>
 
