@@ -13,7 +13,6 @@ const brands = [
   { name: "Primier", logo: primier },
   { name: "Formula Natural", logo: natural },
   { name: "Whiskas", logo: whiskas },
-  { name: "Golden", logo: golden },
 ]
 
 export function Footer() {
